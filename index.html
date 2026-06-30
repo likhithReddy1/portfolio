@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sai Likhith Reddy Koonreddy — Network &amp; Security Engineer</title>
+<meta name="description" content="Portfolio of Sai Likhith Reddy Koonreddy — Computer Science undergraduate specializing in network engineering, intrusion detection, and Linux security. Wireshark, Snort IDS, Cisco Packet Tracer, Python.">
+<meta name="keywords" content="Network Engineer, Network Security, SOC Analyst, NOC Engineer, Wireshark, Snort IDS, Cisco Packet Tracer, Linux, Python, Sai Likhith Reddy">
+<meta name="author" content="Sai Likhith Reddy Koonreddy">
+<link rel="canonical" href="https://likhithreddy1.github.io/portfolio/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sai Likhith Reddy Koonreddy — Network & Security Engineer">
+<meta property="og:description" content="Network Engineering Trainee / SOC Analyst portfolio — packet analysis, intrusion detection, Linux hardening, Cisco networking.">
+<meta property="og:url" content="https://likhithreddy1.github.io/portfolio/">
+<meta property="og:image" content="assets/images/og-cover.png">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sai Likhith Reddy Koonreddy — Network & Security Engineer">
+<meta name="twitter:description" content="Packet analysis. Intrusion detection. Linux hardening. Cisco networking.">
+
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sai Likhith Reddy Koonreddy",
+  "jobTitle": "Network Engineer Trainee",
+  "url": "https://likhithreddy1.github.io/portfolio/",
+  "sameAs": [
+    "https://linkedin.com/in/sai-likhithreddy",
+    "https://github.com/likhithReddy1"
+  ],
+  "alumniOf": "Veltech University",
+  "email": "mailto:likhithreddysai@gmail.com"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- Skip link -->
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- Preloader -->
+<div id="preloader" aria-hidden="true">
+  <div class="preloader-inner">
+    <div class="preloader-prompt"><span class="ppfx">root@likhith</span><span class="ppdiv">:~$</span> <span id="preloaderText"></span><span class="cursor">_</span></div>
+    <div class="preloader-bar"><div class="preloader-bar-fill" id="preloaderFill"></div></div>
+  </div>
+</div>
+
+<!-- Scroll progress -->
+<div id="scrollProgress" aria-hidden="true"></div>
+
+<!-- Cursor glow (desktop only, decorative) -->
+<div id="cursorGlow" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="site-header" id="siteHeader">
+  <nav class="nav" aria-label="Primary">
+    <a href="#hero" class="logo">SLR<span class="logo-dot">.</span><span class="logo-tag">net</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#about" class="nav-link">about</a></li>
+      <li><a href="#skills" class="nav-link">skills</a></li>
+      <li><a href="#certs" class="nav-link">certs</a></li>
+      <li><a href="#projects" class="nav-link">projects</a></li>
+      <li><a href="#education" class="nav-link">education</a></li>
+      <li><a href="#achievements" class="nav-link">achievements</a></li>
+      <li><a href="#contact" class="nav-link">contact</a></li>
+    </ul>
+    <a href="assets/resume/Sai_Likhith_Reddy_Resume.pdf" class="btn btn-ghost nav-resume" download>Resume ↓</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <canvas id="netCanvas" aria-hidden="true"></canvas>
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow"><span class="status-dot"></span> open to network engineering / SOC roles</p>
+        <h1 class="hero-title">
+          Sai Likhith Reddy<br>Koonreddy
+        </h1>
+        <p class="hero-role">
+          <span id="typedRole"></span><span class="cursor cursor-role">_</span>
+        </p>
+        <p class="hero-desc">
+          CSE undergraduate (CGPA 8.45/10) building hands-on depth in TCP/IP networking,
+          packet-level traffic analysis, and Linux intrusion detection — translating
+          classroom theory into working labs with Wireshark, Snort IDS, and Cisco Packet Tracer.
+        </p>
+        <div class="hero-actions">
+          <a href="assets/resume/Sai_Likhith_Reddy_Resume.pdf" class="btn btn-primary" download>Download Resume</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+          <a href="https://linkedin.com/in/sai-likhithreddy" class="icon-btn" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.15 1.45-2.15 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.25 2.37 4.25 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+          </a>
+          <a href="https://github.com/likhithReddy1" class="icon-btn" target="_blank" rel="noopener" aria-label="GitHub profile">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.66.5 12.03c0 5.1 3.29 9.42 7.86 10.96.57.11.78-.25.78-.55v-2.1c-3.2.7-3.87-1.37-3.87-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.7 1.26 3.36.97.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.07.78 2.16v3.2c0 .31.21.67.79.55A10.53 10.53 0 0 0 23.5 12.03C23.5 5.66 18.35.5 12 .5z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-terminal" role="img" aria-label="Terminal window showing a simulated network scan">
+        <div class="terminal-bar">
+          <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+          <span class="terminal-title">nmap — scan.sh</span>
+        </div>
+        <pre class="terminal-body" id="terminalBody" aria-hidden="true"></pre>
+      </div>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll to About section"><span></span></a>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <p class="section-eyebrow">00 / about</p>
+      <h2 class="section-title">Profile</h2>
+      <div class="about-grid">
+        <div class="about-summary">
+          <p class="lede">
+            Results-driven Computer Science &amp; Engineering undergraduate with strong foundations in
+            TCP/IP, the OSI model, LAN/WAN networking, and Linux administration. Comfortable
+            configuring network environments end-to-end, reading live traffic in Wireshark, and
+            standing up intrusion detection with Snort.
+          </p>
+          <p>
+            Currently seeking an entry-level role as <strong>Network Engineer Trainee</strong>,
+            <strong>NOC Engineer</strong>, or <strong>Network Support Engineer</strong> — looking
+            to apply troubleshooting, monitoring, and network security skills inside a real
+            production environment.
+          </p>
+          <div class="about-cards">
+            <div class="about-card">
+              <h3>Education</h3>
+              <p>B.Tech, Computer Science &amp; Engineering<br>Veltech University, Chennai — CGPA 8.45/10.0</p>
+            </div>
+            <div class="about-card">
+              <h3>Strengths</h3>
+              <p>Packet-level traffic analysis, firewall &amp; IDS configuration, Linux hardening, network design &amp; troubleshooting.</p>
+            </div>
+            <div class="about-card">
+              <h3>Technical Interests</h3>
+              <p>Intrusion detection, SOC operations, network forensics, cloud networking foundations.</p>
+            </div>
+            <div class="about-card">
+              <h3>Goal</h3>
+              <p>Entry-level Network / Security Engineer role applying hands-on lab experience to production infrastructure.</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-stats">
+          <div class="profile-photo-frame">
+            <div class="ppf-corner ppf-tl"></div>
+            <div class="ppf-corner ppf-tr"></div>
+            <div class="ppf-corner ppf-bl"></div>
+            <div class="ppf-corner ppf-br"></div>
+            <img src="assets/img/profile.jpg" alt="Portrait of Sai Likhith Reddy Koonreddy" loading="lazy">
+            <div class="ppf-scanline" aria-hidden="true"></div>
+            <p class="ppf-tag">// IDENT_VERIFIED</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-count="8.45" data-decimals="2">0</span>
+            <span class="stat-label">CGPA / 10.0</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-count="5000">0</span>
+            <span class="stat-label">packets validated in Network Packet Analyzer</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-count="90">0</span>
+            <span class="stat-label">%+ Snort IDS detection rate achieved</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-count="3">0</span>
+            <span class="stat-label">independent network &amp; security lab projects</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <p class="section-eyebrow">01 / skills</p>
+      <h2 class="section-title">Technical Skills</h2>
+
+      <div class="skill-filters" id="skillFilters" role="tablist" aria-label="Filter skills by category">
+        <button class="filter-chip is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter-chip" data-filter="networking" role="tab" aria-selected="false">Networking</button>
+        <button class="filter-chip" data-filter="security" role="tab" aria-selected="false">Security</button>
+        <button class="filter-chip" data-filter="systems" role="tab" aria-selected="false">Systems &amp; Cloud</button>
+        <button class="filter-chip" data-filter="programming" role="tab" aria-selected="false">Programming</button>
+        <button class="filter-chip" data-filter="soft" role="tab" aria-selected="false">Soft Skills</button>
+      </div>
+
+      <div class="skills-grid" id="skillsGrid"><!-- injected by JS --></div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section" id="certs">
+    <div class="container">
+      <p class="section-eyebrow">02 / certifications</p>
+      <h2 class="section-title">Certifications</h2>
+      <div class="cert-timeline">
+
+        <div class="cert-card">
+          <div class="cert-date">2026</div>
+          <div class="cert-body">
+            <h3>Networking Basics</h3>
+            <p class="cert-org">Cisco Networking Academy</p>
+            <p class="cert-desc">Foundational certification covering core networking concepts: addressing, routing, switching, and protocol fundamentals.</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-date">2024</div>
+          <div class="cert-body">
+            <h3>AWS Academy Cloud Foundations</h3>
+            <p class="cert-org">Amazon Web Services (AWS Academy)</p>
+            <p class="cert-desc">Cloud networking fundamentals including VPCs, subnets, and security groups.</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-date">2024</div>
+          <div class="cert-body">
+            <h3>NPTEL Machine Learning Certification</h3>
+            <p class="cert-org">National Programme on Technology Enhanced Learning</p>
+            <p class="cert-desc">Applied focus on AI/ML use cases relevant to cybersecurity and network anomaly detection.</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-date">Ongoing</div>
+          <div class="cert-body">
+            <h3>TryHackMe — SOC Level 1 Learning Path</h3>
+            <p class="cert-org">TryHackMe</p>
+            <p class="cert-desc">Pre-Security, Linux Fundamentals, and SOC Level 1 modules — building hands-on detection and triage skills.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <p class="section-eyebrow">03 / projects</p>
+      <h2 class="section-title">Projects</h2>
+
+      <div class="project-filters" id="projectFilters">
+        <button class="filter-chip is-active" data-pfilter="all">All</button>
+        <button class="filter-chip" data-pfilter="Python">Python</button>
+        <button class="filter-chip" data-pfilter="Linux">Linux</button>
+        <button class="filter-chip" data-pfilter="Cisco">Cisco</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+
+        <article class="project-card" data-tags="Python">
+          <div class="project-visual" aria-hidden="true">
+            <div class="visual-scan"><span></span><span></span><span></span></div>
+          </div>
+          <div class="project-content">
+            <span class="project-year">2025</span>
+            <h3>Network Packet Analyzer</h3>
+            <p class="project-stack">Python · Scapy · Socket Programming · Wireshark</p>
+            <p><strong>Problem:</strong> Need visibility into live LAN traffic without relying solely on GUI tools.</p>
+            <p><strong>Objective:</strong> Build a Python packet sniffer capable of capturing and dissecting live TCP/UDP traffic.</p>
+            <p><strong>Approach:</strong> Used Scapy to capture and parse HTTP, DNS, and ICMP packets, extracting source/destination IPs, ports, and payload summaries into structured log reports. Deployed and tested on a Kali Linux VM.</p>
+            <p><strong>Result:</strong> Validated across 5,000+ packets, with captures cross-checked against Wireshark for accuracy.</p>
+            <p><strong>My role:</strong> Sole developer — design, scripting, testing, and validation.</p>
+            <p><strong>Key learning:</strong> Deepened understanding of protocol headers and how raw traffic maps to OSI layers.</p>
+            <div class="project-links">
+              <a href="https://github.com/likhithReddy1" target="_blank" rel="noopener" class="btn btn-sm btn-outline">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-tags="Linux">
+          <div class="project-visual" aria-hidden="true">
+            <div class="visual-shield"></div>
+          </div>
+          <div class="project-content">
+            <span class="project-year">2025</span>
+            <h3>Linux Hardening &amp; Intrusion Detection Lab</h3>
+            <p class="project-stack">Linux (Ubuntu) · Snort IDS · Bash · UFW/Iptables · VirtualBox</p>
+            <p><strong>Problem:</strong> Production Linux hosts need layered defense against scans and brute-force attempts.</p>
+            <p><strong>Objective:</strong> Stand up an attacker–victim lab and validate detection &amp; firewall controls.</p>
+            <p><strong>Approach:</strong> Built a VirtualBox attacker–victim environment; applied UFW/Iptables rules for network segmentation; deployed and tuned Snort IDS with custom rules targeting port scans, SYN floods, and SSH brute-force.</p>
+            <p><strong>Result:</strong> Achieved a 90%+ detection rate; authored a server hardening checklist covering SSH key auth, Fail2Ban, cron auditing, and sudo restrictions.</p>
+            <p><strong>My role:</strong> Sole engineer — lab design, rule tuning, and documentation.</p>
+            <p><strong>Key learning:</strong> Practical tradeoffs between detection sensitivity and false-positive rate.</p>
+            <div class="project-links">
+              <a href="https://github.com/likhithReddy1" target="_blank" rel="noopener" class="btn btn-sm btn-outline">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-tags="Cisco">
+          <div class="project-visual" aria-hidden="true">
+            <div class="visual-topology">
+              <span class="node n1"></span><span class="node n2"></span><span class="node n3"></span><span class="node n4"></span>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-year">2024</span>
+            <h3>Small Office Network Design</h3>
+            <p class="project-stack">Cisco Packet Tracer · VLAN · Inter-VLAN Routing · DHCP · DNS</p>
+            <p><strong>Problem:</strong> A small office needs a segmented, manageable LAN with automatic addressing.</p>
+            <p><strong>Objective:</strong> Design and simulate a complete office topology with VLAN segmentation.</p>
+            <p><strong>Approach:</strong> Built VLAN segmentation with inter-VLAN routing via Layer 3 switches, dynamic IP allocation via DHCP, and DNS resolution.</p>
+            <p><strong>Result:</strong> Verified end-to-end connectivity across multiple VLANs using ping and traceroute.</p>
+            <p><strong>My role:</strong> Sole designer — topology planning, configuration, and verification.</p>
+            <p><strong>Key learning:</strong> How VLAN boundaries and L3 routing interact in a real small-office topology.</p>
+            <div class="project-links">
+              <a href="https://github.com/likhithReddy1" target="_blank" rel="noopener" class="btn btn-sm btn-outline">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="container">
+      <p class="section-eyebrow">04 / education</p>
+      <h2 class="section-title">Education Timeline</h2>
+      <div class="edu-timeline">
+        <div class="edu-item">
+          <div class="edu-marker"></div>
+          <div class="edu-card">
+            <span class="edu-year">2022 – 2026</span>
+            <h3>B.Tech, Computer Science &amp; Engineering</h3>
+            <p class="edu-org">Veltech University, Avadi, Chennai, Tamil Nadu</p>
+            <p class="edu-cgpa">CGPA: 8.45 / 10.0</p>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-marker"></div>
+          <div class="edu-card">
+            <span class="edu-year">2020 – 2022</span>
+            <h3>State Board Intermediate (Class XII)</h3>
+            <p class="edu-org">Narayana Junior College, Telangana</p>
+            <p class="edu-cgpa">CGPA: 9.5 / 10.0</p>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-marker"></div>
+          <div class="edu-card">
+            <span class="edu-year">2019 – 2020</span>
+            <h3>Central Board of Secondary Education (Class X)</h3>
+            <p class="edu-org">Kendriya Vidyalaya Sangathan</p>
+            <p class="edu-cgpa">CGPA: 7.6 / 10.0</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HANDS-ON / EXPERIENCE -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <p class="section-eyebrow">05 / hands-on experience</p>
+      <h2 class="section-title">Labs &amp; Practical Training</h2>
+      <p class="lede" style="max-width:60ch;margin-bottom:2.5rem;">No formal work experience yet — depth instead comes from self-directed labs, structured learning paths, and simulation environments.</p>
+      <div class="experience-grid">
+        <div class="exp-card">
+          <h3>TryHackMe — SOC Level 1 Path</h3>
+          <p>Pre-Security, Linux Fundamentals, and SOC Level 1 modules — ongoing, hands-on detection and triage practice.</p>
+        </div>
+        <div class="exp-card">
+          <h3>VirtualBox Attacker–Victim Lab</h3>
+          <p>Built and operated an isolated lab to test firewall rules and Snort IDS detections against simulated attacks.</p>
+        </div>
+        <div class="exp-card">
+          <h3>Kali Linux Packet Capture</h3>
+          <p>Deployed a custom packet sniffer on a Kali Linux VM, validating results against Wireshark.</p>
+        </div>
+        <div class="exp-card">
+          <h3>Cisco Packet Tracer Simulation</h3>
+          <p>Designed and tested a multi-VLAN office network topology with DHCP and DNS configuration.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section class="section" id="tools">
+    <div class="container">
+      <p class="section-eyebrow">06 / tools &amp; technologies</p>
+      <h2 class="section-title">Toolkit</h2>
+      <div class="tools-grid">
+        <div class="tool-chip">Wireshark</div>
+        <div class="tool-chip">Nmap</div>
+        <div class="tool-chip">Snort IDS</div>
+        <div class="tool-chip">Cisco Packet Tracer</div>
+        <div class="tool-chip">Iptables / UFW</div>
+        <div class="tool-chip">Kali Linux</div>
+        <div class="tool-chip">Ubuntu</div>
+        <div class="tool-chip">Windows Server</div>
+        <div class="tool-chip">VirtualBox</div>
+        <div class="tool-chip">VMware</div>
+        <div class="tool-chip">Docker</div>
+        <div class="tool-chip">AWS</div>
+        <div class="tool-chip">Python</div>
+        <div class="tool-chip">Scapy</div>
+        <div class="tool-chip">Bash</div>
+        <div class="tool-chip">Git</div>
+        <div class="tool-chip">Fail2Ban</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="section section-alt" id="achievements">
+    <div class="container">
+      <p class="section-eyebrow">07 / achievements</p>
+      <h2 class="section-title">Achievements</h2>
+      <div class="achieve-grid">
+        <div class="achieve-card">
+          <h3>TryHackMe Learning Paths</h3>
+          <p>Completed Pre-Security, SOC Level 1, and Linux Fundamentals — building practical network monitoring and threat detection skills.</p>
+        </div>
+        <div class="achieve-card">
+          <h3>CTF Participation</h3>
+          <p>Actively competing in Capture The Flag events, developing hands-on skills in network forensics, cryptography, and web exploitation.</p>
+        </div>
+        <div class="achieve-card">
+          <h3>8.45 CGPA + Self-Directed Labs</h3>
+          <p>Maintained a strong academic record while completing multiple independent networking and cybersecurity lab projects.</p>
+        </div>
+        <div class="achieve-card">
+          <h3>AWS Academy Cloud Foundations</h3>
+          <p>Certified in cloud networking concepts including VPCs, subnets, and security groups.</p>
+        </div>
+        <div class="achieve-card">
+          <h3>NPTEL Machine Learning</h3>
+          <p>Completed with an application focus on AI/ML use cases in cybersecurity and network anomaly detection.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section class="section" id="resume">
+    <div class="container resume-section">
+      <p class="section-eyebrow">08 / resume</p>
+      <h2 class="section-title">Resume</h2>
+      <div class="resume-box">
+        <div class="resume-preview">
+          <iframe src="assets/resume/Sai_Likhith_Reddy_Resume.pdf" title="Resume preview" loading="lazy"></iframe>
+        </div>
+        <div class="resume-side">
+          <p>Full resume in PDF — work history, certifications, and complete project detail in one document.</p>
+          <a href="assets/resume/Sai_Likhith_Reddy_Resume.pdf" class="btn btn-primary" download>Download PDF</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <p class="section-eyebrow">09 / contact</p>
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Direct</h3>
+          <ul class="contact-list">
+            <li>
+              <span>Email</span>
+              <button class="copy-btn" data-copy="likhithreddysai@gmail.com" aria-label="Copy email address">likhithreddysai@gmail.com</button>
+            </li>
+            <li><span>Phone</span><a href="tel:+918008762634">+91 80087 62634</a></li>
+            <li><span>Location</span><a href="#">Nalgonda, Telangana, India</a></li>
+            <li><span>LinkedIn</span><a href="https://linkedin.com/in/sai-likhithreddy" target="_blank" rel="noopener">linkedin.com/in/sai-likhithreddy</a></li>
+            <li><span>GitHub</span><a href="https://github.com/likhithReddy1" target="_blank" rel="noopener">github.com/likhithReddy1</a></li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3>Send a message</h3>
+          <label for="cf-name">Name</label>
+          <input type="text" id="cf-name" name="name" required autocomplete="name">
+          <label for="cf-email">Email</label>
+          <input type="email" id="cf-email" name="email" required autocomplete="email">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="5" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-note">This form is a static demo — connect it to a backend or service like Formspree to receive messages.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <p class="section-eyebrow">10 / faq</p>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>What roles are you looking for?</summary>
+          <p>Entry-level Network Engineer Trainee, NOC Engineer, or Network Support Engineer positions where I can apply troubleshooting, monitoring, and network security skills in production.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What tools are you most comfortable with?</summary>
+          <p>Wireshark, Nmap, Snort IDS, and Cisco Packet Tracer, alongside Python (Scapy) for custom tooling and Linux (Kali, Ubuntu) for hands-on lab work.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do you have professional work experience?</summary>
+          <p>Not yet — my background is built from structured learning paths (TryHackMe SOC Level 1), self-directed labs, and CTF participation, detailed in the Labs &amp; Practical Training section above.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Where can I see your work?</summary>
+          <p>Project write-ups are in the Projects section above, and code is on <a href="https://github.com/likhithReddy1" target="_blank" rel="noopener">GitHub</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a href="#hero" class="logo">SLR<span class="logo-dot">.</span><span class="logo-tag">net</span></a>
+    <div class="footer-links">
+      <a href="https://linkedin.com/in/sai-likhithreddy" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/likhithReddy1" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:likhithreddysai@gmail.com">Email</a>
+    </div>
+    <p class="footer-copy">© <span id="year"></span> Sai Likhith Reddy Koonreddy. All rights reserved.</p>
+  </div>
+  <button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

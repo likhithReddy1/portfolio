@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 — Host Unreachable</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;}
+  body{
+    margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+    background:#0A0A0A; color:#fff; font-family:'JetBrains Mono',monospace; text-align:center; padding:24px;
+  }
+  .wrap{max-width:520px;}
+  h1{font-family:'Space Grotesk',sans-serif; font-size:clamp(3rem,10vw,6rem); margin:0; color:#E50914; line-height:1;}
+  p{color:#9A9A9A; margin:16px 0 28px; font-size:.95rem;}
+  .code{background:#1A1A1A; border:1px solid #262626; border-radius:8px; padding:14px 18px; text-align:left; font-size:.82rem; margin-bottom:28px; color:#ddd;}
+  .code .accent{color:#E50914;}
+  a{display:inline-block; background:linear-gradient(135deg,#E50914,#B3001B); color:#fff; text-decoration:none; padding:13px 26px; border-radius:8px; font-size:.85rem;}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>404</h1>
+    <div class="code">$ ping requested-page<br><span class="accent">Request timed out.</span> Host unreachable.</div>
+    <p>The page you're looking for doesn't exist or has moved.</p>
+    <a href="/index.html">Return to home</a>
+  </div>
+</body>
+</html>
